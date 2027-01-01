@@ -51,3 +51,7 @@ For issues, use [GitHub Issues](https://github.com/ek-mc/easypercent-percentage-
 
 This repository uses GitHub Actions workflows:
 - `ci.yml`
+
+### Local checks
+
+No package installation or generated build is required for this static app. Run `node --test tests/*.test.cjs` to exercise the shipped inline calculator and static assets. Browser/clipboard smoke checks are verified separately.
